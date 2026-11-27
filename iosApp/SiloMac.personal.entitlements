@@ -10,7 +10,7 @@
 	<true/>
 	<key>keychain-access-groups</key>
 	<array>
-		<string>$(AppIdentifierPrefix)org.siloserver.silo.shared</string>
+		<string>$(AppIdentifierPrefix)net.couchnight.app.shared</string>
 	</array>
 </dict>
 </plist>

@@ -653,7 +653,7 @@ final class ProfileLaunchIdentityTests: XCTestCase {
     }
 
     func testAppLocalKeychainFallbackPolicyRecognizesUnsignedArchiveGroup() {
-        let unprefixedGroup = "org.siloserver.silo.shared"
+        let unprefixedGroup = "net.couchnight.app.shared"
 
         XCTAssertEqual(
             SideloadKeychainFallbackPolicy.resolvedAccessGroup(

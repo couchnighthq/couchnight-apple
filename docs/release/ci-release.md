@@ -12,7 +12,7 @@ earlier tag to continue from: enter `1.0.0` as `version`.
 The run tags the commit `v1.0.0-beta.66`, publishes a GitHub prerelease with the
 pull requests merged since the previous build (grouped by label), and uploads
 iOS, tvOS, and macOS `1.0.0 (66)` to TestFlight's external groups. The Mac app
-shares the `org.siloserver.silo` App Store app with iPhone and Apple TV
+shares the `net.couchnight.app` App Store app with iPhone and Apple TV
 (Universal Purchase), so the same groups get all three.
 
 TestFlight's "What to Test" is Claude's short summary of those pull request

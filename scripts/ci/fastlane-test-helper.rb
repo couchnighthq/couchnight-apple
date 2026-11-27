@@ -85,10 +85,10 @@ class FastfileHarness
 
   def lane_context
     { SharedValues::MATCH_PROVISIONING_PROFILE_MAPPING => {
-      "org.siloserver.silo" => "app-profile",
-      "org.siloserver.silo.NotificationService" => "notifications-profile",
-      "org.siloserver.silo.DownloadsActivity" => "activity-profile",
-      "org.siloserver.silo.topshelf" => "topshelf-profile"
+      "net.couchnight.app" => "app-profile",
+      "net.couchnight.app.NotificationService" => "notifications-profile",
+      "net.couchnight.app.DownloadsActivity" => "activity-profile",
+      "net.couchnight.app.topshelf" => "topshelf-profile"
     } }
   end
 

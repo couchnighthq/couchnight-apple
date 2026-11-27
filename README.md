@@ -1,3 +1,6 @@
+> **CouchNight Apple** — a fork of Silo's Apple apps ([Silo-Server/silo-apple](https://github.com/Silo-Server/silo-apple)).
+> CouchNight is not affiliated with or endorsed by Silo Media L.L.C.
+
 # Silo Apple
 
 Native Apple clients for the [Silo](https://github.com/Silo-Server/silo-server) self-hosted media server.
