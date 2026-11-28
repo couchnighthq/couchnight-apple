@@ -8,235 +8,235 @@
         "ar" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "يستخدم Silo شبكتك المحلية للعثور على خوادم Silo، ولإعداد Silo على التلفزيون والعثور عليه والتحكم فيه."
+            "value" : "يستخدم CouchNight شبكتك المحلية للعثور على خوادم CouchNight، ولإعداد CouchNight على التلفزيون والعثور عليه والتحكم فيه."
           }
         },
         "bg" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Silo използва локалната ви мрежа, за да намира сървъри на Silo и да настройва, намира и управлява Silo на телевизора ви."
+            "value" : "CouchNight използва локалната ви мрежа, за да намира сървъри на CouchNight и да настройва, намира и управлява CouchNight на телевизора ви."
           }
         },
         "ca" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Silo utilitza la xarxa local per trobar servidors de Silo i per configurar, trobar i controlar Silo a la TV."
+            "value" : "CouchNight utilitza la xarxa local per trobar servidors de CouchNight i per configurar, trobar i controlar CouchNight a la TV."
           }
         },
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Silo používá vaši místní síť k vyhledání serverů Silo a k nastavení, vyhledání a ovládání aplikace Silo na vaší televizi."
+            "value" : "CouchNight používá vaši místní síť k vyhledání serverů CouchNight a k nastavení, vyhledání a ovládání aplikace CouchNight na vaší televizi."
           }
         },
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Silo bruger dit lokale netværk til at finde Silo-servere og til at konfigurere, finde og styre Silo på dit tv."
+            "value" : "CouchNight bruger dit lokale netværk til at finde CouchNight-servere og til at konfigurere, finde og styre CouchNight på dit tv."
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Silo verwendet dein lokales Netzwerk, um Silo-Server zu finden und um Silo auf deinem Fernseher einzurichten, zu finden und zu steuern."
+            "value" : "CouchNight verwendet dein lokales Netzwerk, um CouchNight-Server zu finden und um CouchNight auf deinem Fernseher einzurichten, zu finden und zu steuern."
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Το Silo χρησιμοποιεί το τοπικό σας δίκτυο για να βρίσκει διακομιστές Silo και για να ρυθμίζει, να εντοπίζει και να ελέγχει το Silo στην τηλεόρασή σας."
+            "value" : "Το CouchNight χρησιμοποιεί το τοπικό σας δίκτυο για να βρίσκει διακομιστές CouchNight και για να ρυθμίζει, να εντοπίζει και να ελέγχει το CouchNight στην τηλεόρασή σας."
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Silo uses your local network to find Silo servers, and to set up, find, and control Silo on your TV."
+            "value" : "CouchNight uses your local network to find CouchNight servers, and to set up, find, and control CouchNight on your TV."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Silo usa tu red local para encontrar servidores de Silo y para configurar, encontrar y controlar Silo en tu TV."
+            "value" : "CouchNight usa tu red local para encontrar servidores de CouchNight y para configurar, encontrar y controlar CouchNight en tu TV."
           }
         },
         "et" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Silo kasutab teie kohtvõrku, et leida Silo servereid ning seadistada, leida ja juhtida Silot teie teleris."
+            "value" : "CouchNight kasutab teie kohtvõrku, et leida CouchNight servereid ning seadistada, leida ja juhtida CouchNighti teie teleris."
           }
         },
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Silo käyttää lähiverkkoasi Silo-palvelimien löytämiseen sekä Silon määrittämiseen, löytämiseen ja ohjaamiseen tv:ssäsi."
+            "value" : "CouchNight käyttää lähiverkkoasi CouchNight-palvelimien löytämiseen sekä CouchNightin määrittämiseen, löytämiseen ja ohjaamiseen tv:ssäsi."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Silo utilise votre réseau local pour trouver des serveurs Silo, et pour configurer, trouver et contrôler Silo sur votre TV."
+            "value" : "CouchNight utilise votre réseau local pour trouver des serveurs CouchNight, et pour configurer, trouver et contrôler CouchNight sur votre TV."
           }
         },
         "he" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "הרשת המקומית שלך משמשת את Silo כדי למצוא שרתי Silo, וכדי להגדיר את Silo בטלוויזיה, למצוא אותו ולשלוט בו."
+            "value" : "הרשת המקומית שלך משמשת את CouchNight כדי למצוא שרתי CouchNight, וכדי להגדיר את CouchNight בטלוויזיה, למצוא אותו ולשלוט בו."
           }
         },
         "hi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Silo सर्वर ढूँढने के लिए और आपके टीवी पर Silo को सेट अप करने, ढूँढने और कंट्रोल करने के लिए Silo आपके लोकल नेटवर्क का इस्तेमाल करता है।"
+            "value" : "CouchNight सर्वर ढूँढने के लिए और आपके टीवी पर CouchNight को सेट अप करने, ढूँढने और कंट्रोल करने के लिए CouchNight आपके लोकल नेटवर्क का इस्तेमाल करता है।"
           }
         },
         "hr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Silo upotrebljava vašu lokalnu mrežu za pronalaženje poslužitelja Silo te za postavljanje, pronalaženje i upravljanje aplikacijom Silo na vašem TV-u."
+            "value" : "CouchNight upotrebljava vašu lokalnu mrežu za pronalaženje poslužitelja CouchNight te za postavljanje, pronalaženje i upravljanje aplikacijom CouchNight na vašem TV-u."
           }
         },
         "hu" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "A Silo a helyi hálózatot használja a Silo szerverek megkereséséhez, valamint a TV-n futó Silo beállításához, megkereséséhez és vezérléséhez."
+            "value" : "A CouchNight a helyi hálózatot használja a CouchNight szerverek megkereséséhez, valamint a TV-n futó CouchNight beállításához, megkereséséhez és vezérléséhez."
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Silo menggunakan jaringan lokal Anda untuk menemukan server Silo, serta untuk menyiapkan, menemukan, dan mengontrol Silo di TV Anda."
+            "value" : "CouchNight menggunakan jaringan lokal Anda untuk menemukan server CouchNight, serta untuk menyiapkan, menemukan, dan mengontrol CouchNight di TV Anda."
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Silo usa la tua rete locale per trovare i server Silo e per configurare, trovare e controllare Silo sulla tua TV."
+            "value" : "CouchNight usa la tua rete locale per trovare i server CouchNight e per configurare, trovare e controllare CouchNight sulla tua TV."
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Siloはローカルネットワークを使用して、Siloサーバーを検出したり、テレビのSiloを設定・検出・操作したりします。"
+            "value" : "CouchNightはローカルネットワークを使用して、CouchNightサーバーを検出したり、テレビのCouchNightを設定・検出・操作したりします。"
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Silo는 로컬 네트워크를 사용해 Silo 서버를 찾고, TV에서 Silo를 설정하고 찾고 제어해요."
+            "value" : "CouchNight는 로컬 네트워크를 사용해 CouchNight 서버를 찾고, TV에서 CouchNight를 설정하고 찾고 제어해요."
           }
         },
         "lt" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "„Silo“ naudoja jūsų vietinį tinklą, kad rastų „Silo“ serverius, taip pat kad nustatytų, rastų ir valdytų „Silo“ jūsų televizoriuje."
+            "value" : "„CouchNight“ naudoja jūsų vietinį tinklą, kad rastų „CouchNight“ serverius, taip pat kad nustatytų, rastų ir valdytų „CouchNight“ jūsų televizoriuje."
           }
         },
         "lv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Silo izmanto jūsu lokālo tīklu, lai atrastu Silo serverus, kā arī lai iestatītu, atrastu un vadītu Silo jūsu televizorā."
+            "value" : "CouchNight izmanto jūsu lokālo tīklu, lai atrastu CouchNight serverus, kā arī lai iestatītu, atrastu un vadītu CouchNight jūsu televizorā."
           }
         },
         "ms" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Silo menggunakan rangkaian setempat anda untuk mencari pelayan Silo, serta untuk menyediakan, mencari dan mengawal Silo pada TV anda."
+            "value" : "CouchNight menggunakan rangkaian setempat anda untuk mencari pelayan CouchNight, serta untuk menyediakan, mencari dan mengawal CouchNight pada TV anda."
           }
         },
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Silo bruker det lokale nettverket ditt til å finne Silo-servere og til å konfigurere, finne og styre Silo på TV-en din."
+            "value" : "CouchNight bruker det lokale nettverket ditt til å finne CouchNight-servere og til å konfigurere, finne og styre CouchNight på TV-en din."
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Silo gebruikt je lokale netwerk om Silo-servers te vinden, en om Silo op je tv in te stellen, te vinden en te bedienen."
+            "value" : "CouchNight gebruikt je lokale netwerk om CouchNight-servers te vinden, en om CouchNight op je tv in te stellen, te vinden en te bedienen."
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Silo używa sieci lokalnej do wyszukiwania serwerów Silo oraz do konfigurowania i wyszukiwania aplikacji Silo na telewizorze i sterowania nią."
+            "value" : "CouchNight używa sieci lokalnej do wyszukiwania serwerów CouchNight oraz do konfigurowania i wyszukiwania aplikacji CouchNight na telewizorze i sterowania nią."
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "O Silo usa sua rede local para encontrar servidores Silo e para configurar, encontrar e controlar o Silo na sua TV."
+            "value" : "O CouchNight usa sua rede local para encontrar servidores CouchNight e para configurar, encontrar e controlar o CouchNight na sua TV."
           }
         },
         "pt-PT" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "O Silo usa a sua rede local para encontrar servidores Silo e para configurar, encontrar e controlar o Silo na sua TV."
+            "value" : "O CouchNight usa a sua rede local para encontrar servidores CouchNight e para configurar, encontrar e controlar o CouchNight na sua TV."
           }
         },
         "ro" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Silo folosește rețeaua locală pentru a găsi servere Silo și pentru a configura, găsi și controla Silo pe televizor."
+            "value" : "CouchNight folosește rețeaua locală pentru a găsi servere CouchNight și pentru a configura, găsi și controla CouchNight pe televizor."
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Silo использует локальную сеть, чтобы находить серверы Silo, а также настраивать и находить Silo на вашем телевизоре и управлять им."
+            "value" : "CouchNight использует локальную сеть, чтобы находить серверы CouchNight, а также настраивать и находить CouchNight на вашем телевизоре и управлять им."
           }
         },
         "sk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Silo používa vašu lokálnu sieť na vyhľadávanie serverov Silo a na nastavenie, vyhľadanie a ovládanie aplikácie Silo na vašom televízore."
+            "value" : "CouchNight používa vašu lokálnu sieť na vyhľadávanie serverov CouchNight a na nastavenie, vyhľadanie a ovládanie aplikácie CouchNight na vašom televízore."
           }
         },
         "sl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Silo uporablja vaše lokalno omrežje za iskanje strežnikov Silo ter za nastavitev, iskanje in upravljanje aplikacije Silo na vašem televizorju."
+            "value" : "CouchNight uporablja vaše lokalno omrežje za iskanje strežnikov CouchNight ter za nastavitev, iskanje in upravljanje aplikacije CouchNight na vašem televizorju."
           }
         },
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Silo använder ditt lokala nätverk för att hitta Silo-servrar och för att konfigurera, hitta och styra Silo på din tv."
+            "value" : "CouchNight använder ditt lokala nätverk för att hitta CouchNight-servrar och för att konfigurera, hitta och styra CouchNight på din tv."
           }
         },
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Silo ใช้เครือข่ายภายในเพื่อค้นหาเซิร์ฟเวอร์ Silo และเพื่อตั้งค่า ค้นหา และควบคุม Silo บนทีวี"
+            "value" : "CouchNight ใช้เครือข่ายภายในเพื่อค้นหาเซิร์ฟเวอร์ CouchNight และเพื่อตั้งค่า ค้นหา และควบคุม CouchNight บนทีวี"
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Silo, Silo sunucularını bulmak ve TV’nizde Silo’yu kurmak, bulmak ve kontrol etmek için yerel ağınızı kullanır."
+            "value" : "CouchNight, CouchNight sunucularını bulmak ve TV’nizde CouchNight’ı kurmak, bulmak ve kontrol etmek için yerel ağınızı kullanır."
           }
         },
         "uk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Silo використовує вашу локальну мережу, щоб знаходити сервери Silo, а також налаштовувати й знаходити Silo на телевізорі та керувати ним."
+            "value" : "CouchNight використовує вашу локальну мережу, щоб знаходити сервери CouchNight, а також налаштовувати й знаходити CouchNight на телевізорі та керувати ним."
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Silo dùng mạng cục bộ của bạn để tìm máy chủ Silo, cũng như để thiết lập, tìm và điều khiển Silo trên TV."
+            "value" : "CouchNight dùng mạng cục bộ của bạn để tìm máy chủ CouchNight, cũng như để thiết lập, tìm và điều khiển CouchNight trên TV."
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Silo使用你的本地网络查找Silo服务器，以及在你的电视上设置、查找和控制Silo。"
+            "value" : "CouchNight使用你的本地网络查找CouchNight服务器，以及在你的电视上设置、查找和控制CouchNight。"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Silo 會使用你的區域網路來尋找 Silo 伺服器，以及在你的電視上設定、尋找和控制 Silo。"
+            "value" : "CouchNight 會使用你的區域網路來尋找 CouchNight 伺服器，以及在你的電視上設定、尋找和控制 CouchNight。"
           }
         }
       }

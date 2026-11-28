@@ -1039,7 +1039,7 @@ final class ExternalSignInTests: XCTestCase {
 
     func testWrongPasswordAndLastSignInMethodCopy() throws {
         let wrong = APIv2Error.problem(try decode(APIv2Problem.self, "create_account_identity_link_ticket_wrong_password"))
-        XCTAssertEqual(AccountSignInModel.message(for: wrong, action: .connect), "That Silo password is incorrect.")
+        XCTAssertEqual(AccountSignInModel.message(for: wrong, action: .connect), "That CouchNight password is incorrect.")
         let last = APIv2Error.problem(try decode(APIv2Problem.self, "delete_account_identity_last_sign_in_method"))
         XCTAssertEqual(AccountSignInModel.message(for: last, action: .disconnect),
             "This is your only way to sign in, so it can't be disconnected. Ask an administrator to set a password for your account first.")
@@ -1138,11 +1138,11 @@ final class ExternalSignInTests: XCTestCase {
                 errors: location.map { [APIv2ProblemError(location: $0, code: "invalid", detail: "d")] }))
         }
         let cases: [(Error, String)] = [
-            (problem("validation_failed", 422, at: "body.password"), "That Silo password is incorrect."),
+            (problem("validation_failed", 422, at: "body.password"), "That CouchNight password is incorrect."),
             (problem("validation_failed", 422, at: "body.directory_password"),
                 "The directory didn't accept that username and password."),
             (problem("local_password_required", 409),
-                "Your account has no Silo password to confirm with. Ask an administrator to connect the provider."),
+                "Your account has no CouchNight password to confirm with. Ask an administrator to connect the provider."),
             (problem("not_permitted", 403), ExternalSignInError.reasonText("not_permitted")),
             (problem("account_disabled", 403), ExternalSignInError.reasonText("account_disabled")),
             (problem("identity_linked_elsewhere", 409), ExternalSignInError.reasonText("identity_linked_elsewhere")),

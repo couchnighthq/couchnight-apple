@@ -6,6 +6,12 @@ enum DiagnosticsDestinationChoice: String, Codable, CaseIterable, Sendable {
     case hosted
     case selfHosted = "self_hosted"
 
+    /// CouchNight: Silo's hosted diagnostics service
+    /// (`HostedDiagnosticsAPI.defaultBaseURL`, diagnostics.siloserver.org) is
+    /// not offered. Reports go only to the user's own server. Flip to `true`
+    /// to restore upstream behavior.
+    static let isHostedOffered = false
+
     var title: LocalizedStringResource {
         switch self {
         case .hosted:
@@ -25,22 +31,35 @@ final class DiagnosticsDestinationStore: Sendable {
     /// line. Loaded on first read and written through by `select`; no other
     /// process writes the key.
     private let selection = Mutex<DiagnosticsDestinationChoice?>(nil)
+    private let hostedOffered: Bool
 
-    init(defaults: SharedDefaults = .shared) {
+    init(
+        defaults: SharedDefaults = .shared,
+        hostedOffered: Bool = DiagnosticsDestinationChoice.isHostedOffered
+    ) {
         self.defaults = defaults
+        self.hostedOffered = hostedOffered
+    }
+
+    /// Without the hosted service, a stored or requested `.hosted` (from an
+    /// earlier build or the debug launch argument) reads as `.selfHosted`.
+    func offered(_ destination: DiagnosticsDestinationChoice) -> DiagnosticsDestinationChoice {
+        hostedOffered || destination != .hosted ? destination : .selfHosted
     }
 
     var selectedDestination: DiagnosticsDestinationChoice {
         selection.withLock { selection in
             if let selection { return selection }
             let stored = defaults.string(forKey: Self.selectedDestinationKey)
-                .flatMap(DiagnosticsDestinationChoice.init(rawValue:)) ?? .hosted
+                .flatMap(DiagnosticsDestinationChoice.init(rawValue:))
+                .map(self.offered) ?? self.offered(.hosted)
             selection = stored
             return stored
         }
     }
 
-    func select(_ destination: DiagnosticsDestinationChoice) {
+    func select(_ requested: DiagnosticsDestinationChoice) {
+        let destination = offered(requested)
         // Outside the lock: a defaults write posts its change notification
         // synchronously, and an observer that logs would re-enter the getter.
         defaults.set(destination.rawValue, forKey: Self.selectedDestinationKey)

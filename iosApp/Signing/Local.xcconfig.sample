@@ -1,8 +1,8 @@
 // Copy this file to `Local.xcconfig` (gitignored) to override the signing
 // defaults in `Silo.xcconfig`, `SiloTV.xcconfig`, `SiloMac.xcconfig`,
 // `SiloTVTopShelf.xcconfig`, and `SiloNotificationService.xcconfig`. Use
-// this when you don't have access to the Silo Media L.L.C Apple Developer
-// team that owns `org.siloserver.silo` and the `group.org.siloserver.silo`
+// this when you don't have access to the CouchNight Apple Developer
+// team that owns `net.couchnight.app` and the `group.net.couchnight.app`
 // App Group.
 //
 // Every target xcconfig ends with `#include? "Local.xcconfig"`, so any

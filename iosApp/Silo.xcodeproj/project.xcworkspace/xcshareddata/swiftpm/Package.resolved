@@ -4,7 +4,7 @@
     {
       "identity" : "aetherengine",
       "kind" : "remoteSourceControl",
-      "location" : "https://github.com/Silo-Server/AetherEngine",
+      "location" : "https://github.com/couchnighthq/AetherEngine",
       "state" : {
         "revision" : "f470d8dc610537929c83ef31877287e9d2ad9d28"
       }

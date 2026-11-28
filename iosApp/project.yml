@@ -1,6 +1,6 @@
 name: Silo
 options:
-  bundleIdPrefix: org.siloserver.silo
+  bundleIdPrefix: net.couchnight.app
   deploymentTarget:
     iOS: "18.0"
     macOS: "26.0"
@@ -70,7 +70,7 @@ packages:
   # The only media engine in the replacement player. Keep this at an exact
   # reviewed revision; Package.resolved also freezes its binary dependencies.
   AetherEngine:
-    url: https://github.com/Silo-Server/AetherEngine
+    url: https://github.com/couchnighthq/AetherEngine
     revision: f470d8dc610537929c83ef31877287e9d2ad9d28
   SwiftAssRenderer:
     url: https://github.com/mihai8804858/swift-ass-renderer

@@ -5,7 +5,7 @@
 	<key>CFBundleDevelopmentRegion</key>
 	<string>en</string>
 	<key>CFBundleDisplayName</key>
-	<string>Silo</string>
+	<string>CouchNight</string>
 	<key>CFBundleExecutable</key>
 	<string>$(EXECUTABLE_NAME)</string>
 	<key>CFBundleIcons</key>
@@ -18,7 +18,7 @@
 	<key>CFBundleInfoDictionaryVersion</key>
 	<string>6.0</string>
 	<key>CFBundleName</key>
-	<string>$(PRODUCT_NAME)</string>
+	<string>CouchNight</string>
 	<key>CFBundlePackageType</key>
 	<string>APPL</string>
 	<key>CFBundleShortVersionString</key>
@@ -27,7 +27,7 @@
 	<array>
 		<dict>
 			<key>CFBundleURLName</key>
-			<string>org.siloserver.silo</string>
+			<string>net.couchnight.app</string>
 			<key>CFBundleURLSchemes</key>
 			<array>
 				<string>silo</string>
@@ -38,7 +38,7 @@
 	<key>CFBundleVersion</key>
 	<string>$(CURRENT_PROJECT_VERSION)</string>
 	<key>SiloKeychainAccessGroup</key>
-	<string>$(AppIdentifierPrefix)org.siloserver.silo.shared</string>
+	<string>$(AppIdentifierPrefix)net.couchnight.app.shared</string>
 	<key>SiloUsesUserIndependentKeychain</key>
 	<string>$(SILO_USER_INDEPENDENT_KEYCHAIN)</string>
 	<key>ITSAppUsesNonExemptEncryption</key>
@@ -59,7 +59,7 @@
 		<string>_silo._tcp</string>
 	</array>
 	<key>NSLocalNetworkUsageDescription</key>
-	<string>Silo uses your local network to find Silo servers, and to set up and control Silo on your Apple TV.</string>
+	<string>CouchNight uses your local network to find CouchNight servers, and to set up and control CouchNight on your Apple TV.</string>
 	<key>SiloBuildChannel</key>
 	<string>$(SILO_BUILD_CHANNEL)</string>
 	<key>SiloSourceURL</key>

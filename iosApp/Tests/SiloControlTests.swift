@@ -578,7 +578,7 @@ final class SiloControlRokuTargetTests: XCTestCase {
             protocolVersion: 2, transport: .plain)
         let appleTV = SiloControlTarget(id: "a", name: "Living Room", endpoint: endpoint, serverId: "s",
             serverName: nil, protocolVersion: 2)
-        XCTAssertEqual(SiloControlClient.unreachableMessage(for: roku), "Couldn't reach Den Roku. Open Silo on your Roku.")
+        XCTAssertEqual(SiloControlClient.unreachableMessage(for: roku), "Couldn't reach Den Roku. Open CouchNight on your Roku.")
         XCTAssertEqual(SiloControlClient.unreachableMessage(for: appleTV), "Couldn't reach Living Room.")
     }
 }

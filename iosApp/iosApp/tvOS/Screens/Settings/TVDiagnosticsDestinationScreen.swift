@@ -14,15 +14,17 @@ struct TVDiagnosticsDestinationScreen: View {
             VStack(alignment: .leading, spacing: 24) {
                 Text(.diagnosticsRowSendReportsTo)
                     .font(.largeTitle.bold())
-                Text(.diagnosticsDestinationHostedDefaultDescription)
-                    .font(.title2)
-                    .foregroundStyle(Color.siloSecondaryText)
+                if DiagnosticsDestinationChoice.isHostedOffered {
+                    Text(.diagnosticsDestinationHostedDefaultDescription)
+                        .font(.title2)
+                        .foregroundStyle(Color.siloSecondaryText)
 
-                Button(.diagnosticsDestinationHosted) {
-                    select(.hosted)
+                    Button(.diagnosticsDestinationHosted) {
+                        select(.hosted)
+                    }
+                    .buttonStyle(TVSettingsPaneRowStyle())
+                    .focused($focusedDestination, equals: .hosted)
                 }
-                .buttonStyle(TVSettingsPaneRowStyle())
-                .focused($focusedDestination, equals: .hosted)
 
                 Button(.diagnosticsDestinationMyServer) {
                     select(.selfHosted)

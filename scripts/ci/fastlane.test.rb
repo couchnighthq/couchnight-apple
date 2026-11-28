@@ -158,14 +158,14 @@ class FastlaneReleaseTest < Minitest::Test
     @lane.run_lane(:beta_macos)
     match = action_options(:match)
     assert_equal "macos", match[:platform]
-    assert_equal ["org.siloserver.silo"], match[:app_identifier]
+    assert_equal ["net.couchnight.app"], match[:app_identifier]
     assert_equal ["mac_installer_distribution"], match[:additional_cert_types]
     assert_equal ["SiloMac"], action_options(:update_code_signing_settings)[:targets]
     build = action_options(:build_app)
     assert_equal "SiloMac", build[:scheme]
     assert_equal "generic/platform=macOS", build[:destination]
     assert_equal "build/macos/Silo.xcarchive", build[:archive_path]
-    assert_equal({ "org.siloserver.silo" => "app-profile" }, build[:export_options][:provisioningProfiles])
+    assert_equal({ "net.couchnight.app" => "app-profile" }, build[:export_options][:provisioningProfiles])
     validator = @lane.actions.find { |action, args| action == :sh && args[0] == "python3" }.last
     assert validator[2].end_with?("build/macos/Silo.xcarchive/Products/Applications/Silo.app")
     upload = action_options(:testflight)
@@ -416,7 +416,7 @@ class FastlaneReleaseTest < Minitest::Test
 
   def assert_distribution_options(platform)
     options = distribution_options
-    assert_equal "org.siloserver.silo", options[:app_identifier]
+    assert_equal "net.couchnight.app", options[:app_identifier]
     assert_equal platform, options[:app_platform]
     assert_equal "1.4.0", options[:app_version]
     assert_equal "7", options[:build_number]

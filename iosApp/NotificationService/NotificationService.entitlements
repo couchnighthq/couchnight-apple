@@ -4,11 +4,11 @@
 <dict>
 	<key>com.apple.security.application-groups</key>
 	<array>
-		<string>group.org.siloserver.silo</string>
+		<string>group.net.couchnight.app</string>
 	</array>
 	<key>keychain-access-groups</key>
 	<array>
-		<string>$(AppIdentifierPrefix)org.siloserver.silo.shared</string>
+		<string>$(AppIdentifierPrefix)net.couchnight.app.shared</string>
 	</array>
 </dict>
 </plist>

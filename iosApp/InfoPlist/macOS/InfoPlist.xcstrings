@@ -8,235 +8,235 @@
         "ar" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "يستخدم Silo شبكتك المحلية للعثور على خوادم Silo."
+            "value" : "يستخدم CouchNight شبكتك المحلية للعثور على خوادم CouchNight."
           }
         },
         "bg" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Silo използва локалната ви мрежа, за да намира сървъри на Silo."
+            "value" : "CouchNight използва локалната ви мрежа, за да намира сървъри на CouchNight."
           }
         },
         "ca" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Silo utilitza la xarxa local per trobar servidors de Silo."
+            "value" : "CouchNight utilitza la xarxa local per trobar servidors de CouchNight."
           }
         },
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Silo používá vaši místní síť k vyhledání serverů Silo."
+            "value" : "CouchNight používá vaši místní síť k vyhledání serverů CouchNight."
           }
         },
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Silo bruger dit lokale netværk til at finde Silo-servere."
+            "value" : "CouchNight bruger dit lokale netværk til at finde CouchNight-servere."
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Silo verwendet dein lokales Netzwerk, um Silo-Server zu finden."
+            "value" : "CouchNight verwendet dein lokales Netzwerk, um CouchNight-Server zu finden."
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Το Silo χρησιμοποιεί το τοπικό σας δίκτυο για να βρίσκει διακομιστές Silo."
+            "value" : "Το CouchNight χρησιμοποιεί το τοπικό σας δίκτυο για να βρίσκει διακομιστές CouchNight."
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Silo uses your local network to find Silo servers."
+            "value" : "CouchNight uses your local network to find CouchNight servers."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Silo usa tu red local para encontrar servidores de Silo."
+            "value" : "CouchNight usa tu red local para encontrar servidores de CouchNight."
           }
         },
         "et" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Silo kasutab teie kohtvõrku, et leida Silo servereid."
+            "value" : "CouchNight kasutab teie kohtvõrku, et leida CouchNight servereid."
           }
         },
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Silo käyttää lähiverkkoasi Silo-palvelimien löytämiseen."
+            "value" : "CouchNight käyttää lähiverkkoasi CouchNight-palvelimien löytämiseen."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Silo utilise votre réseau local pour trouver des serveurs Silo."
+            "value" : "CouchNight utilise votre réseau local pour trouver des serveurs CouchNight."
           }
         },
         "he" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "הרשת המקומית שלך משמשת את Silo כדי למצוא שרתי Silo."
+            "value" : "הרשת המקומית שלך משמשת את CouchNight כדי למצוא שרתי CouchNight."
           }
         },
         "hi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Silo सर्वर ढूँढने के लिए Silo आपके लोकल नेटवर्क का इस्तेमाल करता है।"
+            "value" : "CouchNight सर्वर ढूँढने के लिए CouchNight आपके लोकल नेटवर्क का इस्तेमाल करता है।"
           }
         },
         "hr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Silo upotrebljava vašu lokalnu mrežu za pronalaženje poslužitelja Silo."
+            "value" : "CouchNight upotrebljava vašu lokalnu mrežu za pronalaženje poslužitelja CouchNight."
           }
         },
         "hu" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "A Silo a helyi hálózatot használja a Silo szerverek megkereséséhez."
+            "value" : "A CouchNight a helyi hálózatot használja a CouchNight szerverek megkereséséhez."
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Silo menggunakan jaringan lokal Anda untuk menemukan server Silo."
+            "value" : "CouchNight menggunakan jaringan lokal Anda untuk menemukan server CouchNight."
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Silo usa la tua rete locale per trovare i server Silo."
+            "value" : "CouchNight usa la tua rete locale per trovare i server CouchNight."
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Siloはローカルネットワークを使用して、Siloサーバーを検出します。"
+            "value" : "CouchNightはローカルネットワークを使用して、CouchNightサーバーを検出します。"
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Silo는 로컬 네트워크를 사용해 Silo 서버를 찾아요."
+            "value" : "CouchNight는 로컬 네트워크를 사용해 CouchNight 서버를 찾아요."
           }
         },
         "lt" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "„Silo“ naudoja jūsų vietinį tinklą, kad rastų „Silo“ serverius."
+            "value" : "„CouchNight“ naudoja jūsų vietinį tinklą, kad rastų „CouchNight“ serverius."
           }
         },
         "lv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Silo izmanto jūsu lokālo tīklu, lai atrastu Silo serverus."
+            "value" : "CouchNight izmanto jūsu lokālo tīklu, lai atrastu CouchNight serverus."
           }
         },
         "ms" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Silo menggunakan rangkaian setempat anda untuk mencari pelayan Silo."
+            "value" : "CouchNight menggunakan rangkaian setempat anda untuk mencari pelayan CouchNight."
           }
         },
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Silo bruker det lokale nettverket ditt til å finne Silo-servere."
+            "value" : "CouchNight bruker det lokale nettverket ditt til å finne CouchNight-servere."
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Silo gebruikt je lokale netwerk om Silo-servers te vinden."
+            "value" : "CouchNight gebruikt je lokale netwerk om CouchNight-servers te vinden."
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Silo używa sieci lokalnej do wyszukiwania serwerów Silo."
+            "value" : "CouchNight używa sieci lokalnej do wyszukiwania serwerów CouchNight."
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "O Silo usa sua rede local para encontrar servidores Silo."
+            "value" : "O CouchNight usa sua rede local para encontrar servidores CouchNight."
           }
         },
         "pt-PT" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "O Silo usa a sua rede local para encontrar servidores Silo."
+            "value" : "O CouchNight usa a sua rede local para encontrar servidores CouchNight."
           }
         },
         "ro" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Silo folosește rețeaua locală pentru a găsi servere Silo."
+            "value" : "CouchNight folosește rețeaua locală pentru a găsi servere CouchNight."
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Silo использует локальную сеть, чтобы находить серверы Silo."
+            "value" : "CouchNight использует локальную сеть, чтобы находить серверы CouchNight."
           }
         },
         "sk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Silo používa vašu lokálnu sieť na vyhľadávanie serverov Silo."
+            "value" : "CouchNight používa vašu lokálnu sieť na vyhľadávanie serverov CouchNight."
           }
         },
         "sl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Silo uporablja vaše lokalno omrežje za iskanje strežnikov Silo."
+            "value" : "CouchNight uporablja vaše lokalno omrežje za iskanje strežnikov CouchNight."
           }
         },
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Silo använder ditt lokala nätverk för att hitta Silo-servrar."
+            "value" : "CouchNight använder ditt lokala nätverk för att hitta CouchNight-servrar."
           }
         },
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Silo ใช้เครือข่ายภายในเพื่อค้นหาเซิร์ฟเวอร์ Silo"
+            "value" : "CouchNight ใช้เครือข่ายภายในเพื่อค้นหาเซิร์ฟเวอร์ CouchNight"
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Silo, Silo sunucularını bulmak için yerel ağınızı kullanır."
+            "value" : "CouchNight, CouchNight sunucularını bulmak için yerel ağınızı kullanır."
           }
         },
         "uk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Silo використовує вашу локальну мережу, щоб знаходити сервери Silo."
+            "value" : "CouchNight використовує вашу локальну мережу, щоб знаходити сервери CouchNight."
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Silo dùng mạng cục bộ của bạn để tìm máy chủ Silo."
+            "value" : "CouchNight dùng mạng cục bộ của bạn để tìm máy chủ CouchNight."
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Silo使用你的本地网络查找Silo服务器。"
+            "value" : "CouchNight使用你的本地网络查找CouchNight服务器。"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Silo 會使用你的區域網路來尋找 Silo 伺服器。"
+            "value" : "CouchNight 會使用你的區域網路來尋找 CouchNight 伺服器。"
           }
         }
       }

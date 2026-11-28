@@ -211,7 +211,8 @@ final class DiagnosticsViewModel {
         }
     }
 
-    func setDestination(_ destination: DiagnosticsDestinationChoice) async {
+    func setDestination(_ requested: DiagnosticsDestinationChoice) async {
+        let destination = destinationStore.offered(requested)
         guard destination != selectedDestination else { return }
         generation &+= 1
         let refreshGeneration = generation

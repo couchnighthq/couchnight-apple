@@ -319,9 +319,9 @@ TESTFLIGHT_PLATFORMS = {
     output_name:           "Silo",
     package:               :ipa,
     targets: {
-      "Silo"                    => "org.siloserver.silo",
-      "SiloNotificationService" => "org.siloserver.silo.NotificationService",
-      "SiloDownloadsActivity"   => "org.siloserver.silo.DownloadsActivity",
+      "Silo"                    => "net.couchnight.app",
+      "SiloNotificationService" => "net.couchnight.app.NotificationService",
+      "SiloDownloadsActivity"   => "net.couchnight.app.DownloadsActivity",
     }.freeze,
   }.freeze,
   tvos: {
@@ -333,8 +333,8 @@ TESTFLIGHT_PLATFORMS = {
     output_name:           "SiloTV",
     package:               :ipa,
     targets: {
-      "SiloTV"         => "org.siloserver.silo",
-      "SiloTVTopShelf" => "org.siloserver.silo.topshelf",
+      "SiloTV"         => "net.couchnight.app",
+      "SiloTVTopShelf" => "net.couchnight.app.topshelf",
     }.freeze,
   }.freeze,
   macos: {
@@ -347,7 +347,7 @@ TESTFLIGHT_PLATFORMS = {
     package:               :pkg,
     match_cert_types:      ["mac_installer_distribution"].freeze,
     targets: {
-      "SiloMac" => "org.siloserver.silo",
+      "SiloMac" => "net.couchnight.app",
     }.freeze,
   }.freeze,
 }.freeze
@@ -754,7 +754,7 @@ platform :ios do
     # same build on iPhone, Apple TV, and Mac and in the release tag
     # v1.0.0-beta.66.
     api_key = setup_api_key
-    app_id  = "org.siloserver.silo"
+    app_id  = "net.couchnight.app"
 
     latest = TESTFLIGHT_PLATFORMS.values.map do |config|
       latest_testflight_build_number(
