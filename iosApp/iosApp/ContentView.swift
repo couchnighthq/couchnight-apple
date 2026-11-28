@@ -2778,7 +2778,7 @@ struct MainTabView: View {
     }
 
     private var sidebarTitle: String {
-        serverRegistry.activeServer?.displayName ?? "Silo"
+        serverRegistry.activeServer?.displayName ?? "CouchNight"
     }
 
     /// iPhone + iPad compact width: bottom tab bar, single navigation stack.

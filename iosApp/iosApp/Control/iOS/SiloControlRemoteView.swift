@@ -169,7 +169,7 @@ struct SiloControlRemoteView: View {
             Image(systemName: "appletvremote.gen4")
                 .font(.system(size: 44, weight: .medium))
                 .foregroundStyle(Color.siloOnSurface)
-            Text(.castRemoteConnectedTo(controller.activeTarget?.name ?? "Silo TV"))
+            Text(.castRemoteConnectedTo(controller.activeTarget?.name ?? "CouchNight TV"))
                 .font(.title3.weight(.semibold))
                 .foregroundStyle(Color.siloOnSurface)
             Text(.castRemoteIdleHint)
@@ -183,7 +183,7 @@ struct SiloControlRemoteView: View {
     private var reconnectingView: some View {
         VStack(spacing: 18) {
             ProgressView()
-            Text(.remoteReconnectingTo(controller.lastTarget?.name ?? "Silo TV"))
+            Text(.remoteReconnectingTo(controller.lastTarget?.name ?? "CouchNight TV"))
                 .font(.headline)
                 .foregroundStyle(Color.siloSecondaryText)
             (controller.lastTarget?.transport.isRoku == true
@@ -228,7 +228,7 @@ struct SiloControlRemoteView: View {
                 .tint(Color.siloOnSurface)
             } else {
                 ProgressView()
-                Text(.castRemoteConnectingTo(controller.activeTarget?.name ?? "Silo TV"))
+                Text(.castRemoteConnectingTo(controller.activeTarget?.name ?? "CouchNight TV"))
                     .font(.headline)
                     .foregroundStyle(Color.siloSecondaryText)
             }

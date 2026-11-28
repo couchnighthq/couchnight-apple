@@ -153,7 +153,7 @@ enum UICustomizationCapabilityState: Equatable, Sendable {
         case .supported:
             return nil
         case .serverUpgradeRequired:
-            return "Update this Silo server to use synced interface settings."
+            return "Update this CouchNight server to use synced interface settings."
         case .unavailable:
             return "Interface settings are read-only until server support can be verified."
         }
@@ -1101,7 +1101,7 @@ final class UICustomizationPreferences {
         let mapped = SettingsAPIError.from(error)
         switch mapped {
         case .serverUpgradeRequired, .unknownSetting:
-            return "Update this Silo server to sync interface preferences."
+            return "Update this CouchNight server to sync interface preferences."
         default:
             return mapped.writeFailure == .release
                 ? "The server didn't accept this change, so it wasn't saved."
