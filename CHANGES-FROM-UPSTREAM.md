@@ -43,6 +43,14 @@ Checklist for every upstream merge. One line per modified upstream file.
 - `iosApp/iosApp/Navigation/UICustomizationPreferences.swift`, `Networking/SubtitleSearchModels.swift`, `Networking/ServerDiscovery.swift`, `Components/MediaActionFeedback.swift`, `Components/SiloWordmarkView.swift`, `ContentView.swift`, `Screens/Settings/SettingsViewModel.swift` — hard-coded user-visible "Silo" → CouchNight (server-name fallbacks, English messages, wordmark accessibility label).
 - `iosApp/Tests/{LegalNoticesTests,DiagnosticsViewModelTests,CollectionsViewModelTests,ExternalSignInTests,NetworkSignInTests,SiloControlTests,SubtitleSyncTests,UpdateRequirementTests}.swift` — follow the changes above; new test that hosted diagnostics is not offered.
 
+## Branding pass (2026-11-27)
+- `iosApp/iosApp/Assets.xcassets/AppIcon.appiconset/*.png` — CouchNight iOS (1024, no alpha) and macOS (16–1024) icons.
+- `iosApp/iosApp/Assets.xcassets/TVAppIcon.brandassets/**/*.png` — CouchNight tvOS icon layers (@1x/@2x/App Store) and Top Shelf / Top Shelf Wide.
+- `iosApp/iosApp/Assets.xcassets/SiloWordmark.imageset/silo-wordmark-white.svg` — CouchNight wordmark on the same 764×400 canvas.
+- `iosApp/iosApp/Assets.xcassets/SiloMark.imageset/` — SVG replaced by `silo-mark-flat.png`/`@2x`/`@3x` (CouchNight mark, raster) and `Contents.json` updated.
+- `iosApp/iosApp/Assets.xcassets/SiloProjectIcon.imageset/*.png`, `assets/icon.png` — CouchNight icon.
+- `iosApp/iosApp/Theme/Colors.swift` — `siloIconField` (only used behind the mark on the setup app icon) → indigo `#1D1238`; `DesignSystem/Marquee/MarqueeTV.swift` doc comment.
+
 ## Added files (not upstream)
 - `CHANGES-FROM-UPSTREAM.md`, `BRANDING-ASSETS.md`.
 
