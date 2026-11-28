@@ -59,7 +59,7 @@
 		<string>_silo._tcp</string>
 	</array>
 	<key>NSLocalNetworkUsageDescription</key>
-	<string>Silo uses your local network to find Silo servers, and to set up and control Silo on your Apple TV.</string>
+	<string>CouchNight uses your local network to find CouchNight servers, and to set up and control CouchNight on your Apple TV.</string>
 	<key>SiloBuildChannel</key>
 	<string>$(SILO_BUILD_CHANNEL)</string>
 	<key>SiloSourceURL</key>

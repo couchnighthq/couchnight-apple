@@ -30,6 +30,7 @@ Checklist for every upstream merge. One line per modified upstream file.
 
 ## Rename pass 2 (owner decisions 2026-11-27)
 - `iosApp/iosApp/Localizable.xcstrings`, `iosApp/InfoPlist/{iOS,macOS,tvOS}/InfoPlist.xcstrings`, `.silo-translations` — regenerated with `scripts/sync-translations --local` from couchnighthq/couchnight-translations `rename/pass1` @ 260a5d0 (pin `local-260a5d074387`). Re-sync on every upstream merge.
+- `iosApp/iosApp/Info.plist`, `iosApp/iosApp/tvOS-Info.plist`, `iosApp/macOS-Info.plist` — English `NSLocalNetworkUsageDescription` matches the re-synced InfoPlist catalogs.
 - `iosApp/project.yml`, `iosApp/Silo.xcodeproj/project.xcworkspace/xcshareddata/swiftpm/Package.resolved` — AetherEngine URL → `https://github.com/couchnighthq/AetherEngine`, same revision `f470d8dc…`.
 - `THIRD_PARTY_NOTICES.md`, `iosApp/Resources/OpenSourceLicenses/README.txt` — AetherEngine exact-source link → couchnighthq fork; upstream Silo-Server/AetherEngine credit and PR links kept.
 - `iosApp/iosApp/Shared/Diagnostics/DiagnosticsDestination.swift` — `DiagnosticsDestinationChoice.isHostedOffered = false`; the destination store reads/stores `.hosted` as `.selfHosted` (default was `.hosted`).

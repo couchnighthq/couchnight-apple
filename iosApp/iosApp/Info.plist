@@ -66,7 +66,7 @@
 	<key>NSSupportsLiveActivities</key>
 	<true/>
 	<key>NSLocalNetworkUsageDescription</key>
-	<string>Silo uses your local network to find Silo servers, and to set up, find, and control Silo on your TV.</string>
+	<string>CouchNight uses your local network to find CouchNight servers, and to set up, find, and control CouchNight on your TV.</string>
 	<key>NSBonjourServices</key>
 	<array>
 		<string>_silopair._tcp</string>
