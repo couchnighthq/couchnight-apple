@@ -14,7 +14,8 @@ AetherEngine
   audio-switch tracking, playback recovery, and resuming forward-only
   sources)
   License: GNU LGPL version 3 with the upstream Apple Store / DRM exception
-  Source (modified, as built): https://github.com/Silo-Server/AetherEngine/tree/f470d8dc610537929c83ef31877287e9d2ad9d28
+  Source (modified, as built): https://github.com/couchnighthq/AetherEngine/tree/f470d8dc610537929c83ef31877287e9d2ad9d28
+  (CouchNight's fork of Silo's https://github.com/Silo-Server/AetherEngine at the same commit)
   Upstream base: https://github.com/superuser404notfound/AetherEngine/tree/a6fbf0a1c469df98df66d886482b9f062cdab7f8
   Rebuild: the Package.swift and source tree at that revision, with its
   default package traits, which leave every optional component out: TrueHD

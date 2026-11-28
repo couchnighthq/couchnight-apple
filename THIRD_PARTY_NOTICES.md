@@ -52,8 +52,10 @@ published under the LGPL at the exact source revision below. The bundled
 acknowledgements include AetherEngine's complete license and exception plus
 the GNU GPL version 3 text incorporated by LGPLv3.
 
-- Exact source: <https://github.com/Silo-Server/AetherEngine/tree/f470d8dc610537929c83ef31877287e9d2ad9d28>
-  (engine pull requests: <https://github.com/Silo-Server/AetherEngine/pull/2>,
+- Exact source: <https://github.com/couchnighthq/AetherEngine/tree/f470d8dc610537929c83ef31877287e9d2ad9d28>
+  (CouchNight's fork of Silo's AetherEngine,
+  <https://github.com/Silo-Server/AetherEngine>, at the same commit; Silo's
+  engine pull requests: <https://github.com/Silo-Server/AetherEngine/pull/2>,
   <https://github.com/Silo-Server/AetherEngine/pull/6>,
   <https://github.com/Silo-Server/AetherEngine/pull/15>,
   <https://github.com/Silo-Server/AetherEngine/pull/16>,
