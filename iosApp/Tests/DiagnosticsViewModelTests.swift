@@ -18,12 +18,30 @@ final class DiagnosticsViewModelTests: XCTestCase {
         XCTAssertTrue(epoch.isCurrent(selfHosted, destination: .selfHosted))
     }
 
+    /// CouchNight does not offer Silo's hosted diagnostics service.
+    func testHostedDestinationIsNotOfferedByDefault() throws {
+        let suiteName = "diagnostics-hosted-not-offered-\(UUID().uuidString)"
+        let suite = try XCTUnwrap(UserDefaults(suiteName: suiteName))
+        suite.removePersistentDomain(forName: suiteName)
+        addTeardownBlock { UserDefaults().removePersistentDomain(forName: suiteName) }
+        let defaults = SharedDefaults(suite: suite, standard: suite)
+
+        XCTAssertFalse(DiagnosticsDestinationChoice.isHostedOffered)
+        XCTAssertEqual(DiagnosticsDestinationStore(defaults: defaults).selectedDestination, .selfHosted)
+
+        suite.set(DiagnosticsDestinationChoice.hosted.rawValue, forKey: "diagnostics.destination.v1")
+        let store = DiagnosticsDestinationStore(defaults: defaults)
+        XCTAssertEqual(store.selectedDestination, .selfHosted)
+        store.select(.hosted)
+        XCTAssertEqual(store.selectedDestination, .selfHosted)
+    }
+
     func testLoadSynchronizesDestinationChangedByAnotherViewModel() async throws {
         let suiteName = "diagnostics-view-model-shared-destination-\(UUID().uuidString)"
         let suite = try XCTUnwrap(UserDefaults(suiteName: suiteName))
         suite.removePersistentDomain(forName: suiteName)
         let defaults = SharedDefaults(suite: suite, standard: suite)
-        let destinationStore = DiagnosticsDestinationStore(defaults: defaults)
+        let destinationStore = DiagnosticsDestinationStore(defaults: defaults, hostedOffered: true)
         destinationStore.select(.hosted)
         let root = FileManager.default.temporaryDirectory.appendingPathComponent(
             "DiagnosticsViewModel-shared-destination-\(UUID().uuidString)",
@@ -57,7 +75,7 @@ final class DiagnosticsViewModelTests: XCTestCase {
         let suite = try XCTUnwrap(UserDefaults(suiteName: suiteName))
         suite.removePersistentDomain(forName: suiteName)
         let defaults = SharedDefaults(suite: suite, standard: suite)
-        let destinationStore = DiagnosticsDestinationStore(defaults: defaults)
+        let destinationStore = DiagnosticsDestinationStore(defaults: defaults, hostedOffered: true)
         destinationStore.select(.hosted)
         let consentStore = DiagnosticsConsentStore(
             defaults: defaults,

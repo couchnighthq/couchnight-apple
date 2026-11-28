@@ -6,7 +6,8 @@ struct DiagnosticsSettingsView: View {
     let profile: UserProfile?
 
     @State private var selectedMode: DiagnosticsConsentChoice = .ask
-    @State private var selectedDestination: DiagnosticsDestinationChoice = .hosted
+    @State private var selectedDestination: DiagnosticsDestinationChoice =
+        DiagnosticsDestinationChoice.isHostedOffered ? .hosted : .selfHosted
     @State private var showAlwaysConfirmation = false
     @State private var showNeverConfirmation = false
     @Environment(\.locale) private var locale
@@ -63,7 +64,9 @@ struct DiagnosticsSettingsView: View {
     private var preferencesSection: some View {
         Section {
             Picker(.diagnosticsRowSendReportsTo, selection: $selectedDestination) {
-                Text(.diagnosticsDestinationHosted).tag(DiagnosticsDestinationChoice.hosted)
+                if DiagnosticsDestinationChoice.isHostedOffered {
+                    Text(.diagnosticsDestinationHosted).tag(DiagnosticsDestinationChoice.hosted)
+                }
                 Text(.diagnosticsDestinationMyServer).tag(DiagnosticsDestinationChoice.selfHosted)
             }
             .onChange(of: selectedDestination) { oldValue, newValue in
