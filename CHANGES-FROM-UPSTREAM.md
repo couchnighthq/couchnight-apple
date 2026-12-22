@@ -69,3 +69,11 @@ Same files as the branding pass, contents replaced in place (same names, pixel s
 - `silo://` / `continuum://` deep-link schemes and the `org.siloserver.silo:/auth/callback` OAuth redirect scheme (emitted by the Silo server/web/Roku).
 - Logger subsystem fallbacks, dispatch-queue labels, cache names, keychain service/account prefix, BGTask and background URLSession identifiers (`org.siloserver.silo.*` internal strings).
 - `X-Silo-*` headers, `_silo*._tcp` Bonjour types, `siloserver.org` problem URLs, `Silo*` Info.plist keys.
+
+## Owner's Figma slot exports (2026-12-21)
+The refresh above is replaced with the owner's per-slot Figma exports (couchnight-brand `art/figma/slots/`), used as-is, uniformly downscaled, or converted without a visual change; nothing is rebuilt or recomposited.
+- `iosApp/iosApp/Assets.xcassets/AppIcon.appiconset/*.png` — App icon export (1024, RGB) and its uniform downscales for every macOS size (square, full bleed; the rounded/shadowed macOS shape is gone, as no export provides it).
+- `iosApp/iosApp/Assets.xcassets/TVAppIcon.brandassets/**/*.png` — tvOS back/front layer exports (400×240 @1x/@2x; the front @2x is the 1280×768 App Store front downscaled to 800×480, the same layout), App Store layers (1280×768) and Top Shelf / Top Shelf Wide (@1x/@2x), all as exported.
+- `iosApp/iosApp/Assets.xcassets/SiloWordmark.imageset/` — `silo-wordmark-white.svg` replaced by `silo-wordmark.png`, the 764×400 phone app logo export byte for byte; `Contents.json` updated. The owner's logo SVG embeds the mark as a raster pattern, which asset-catalog SVGs don't reliably render.
+- `iosApp/iosApp/Assets.xcassets/SiloMark.imageset/silo-mark-flat{,@2x,@3x}.png` — Android adaptive foreground export (432, mark on transparent) downscaled to 77/154/231 px (was a 79×77 tight crop).
+- `iosApp/iosApp/Assets.xcassets/SiloProjectIcon.imageset/*.png`, `assets/icon.png` — App icon export downscaled (128/256/512, 256).
