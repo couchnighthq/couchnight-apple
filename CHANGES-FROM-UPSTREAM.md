@@ -51,6 +51,14 @@ Checklist for every upstream merge. One line per modified upstream file.
 - `iosApp/iosApp/Assets.xcassets/SiloProjectIcon.imageset/*.png`, `assets/icon.png` — CouchNight icon.
 - `iosApp/iosApp/Theme/Colors.swift` — `siloIconField` (only used behind the mark on the setup app icon) → indigo `#1D1238`; `DesignSystem/Marquee/MarqueeTV.swift` doc comment.
 
+## Brand refresh: "Projectionist head" mark (2026-12-21)
+Same files as the branding pass, contents replaced in place (same names, pixel sizes, PNG modes; `Contents.json` untouched) with couchnight-brand `dist/assets` art: the plush play mark became the "Projectionist head" camera mark and the wordmark is one colour (cream).
+- `iosApp/iosApp/Assets.xcassets/AppIcon.appiconset/*.png` — new iOS and macOS icons.
+- `iosApp/iosApp/Assets.xcassets/TVAppIcon.brandassets/**/*.png` — new tvOS icon layers, Top Shelf and Top Shelf Wide.
+- `iosApp/iosApp/Assets.xcassets/SiloWordmark.imageset/silo-wordmark-white.svg` — one-colour cream wordmark, same 764×400 canvas.
+- `iosApp/iosApp/Assets.xcassets/SiloMark.imageset/silo-mark-flat{,@2x,@3x}.png` — camera mark fitted inside the existing pixel boxes.
+- `iosApp/iosApp/Assets.xcassets/SiloProjectIcon.imageset/*.png`, `assets/icon.png` — new icon master.
+
 ## Added files (not upstream)
 - `CHANGES-FROM-UPSTREAM.md`, `BRANDING-ASSETS.md`.
 

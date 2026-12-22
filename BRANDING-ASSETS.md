@@ -1,7 +1,10 @@
 # Branding assets carrying Silo branding (CouchNight fork)
 
 Branding pass (2026-11-27) replaced the shipped Silo artwork with CouchNight artwork from
-`~/couchnight/brand/generated` (status column below: DONE / PENDING / KEPT). Asset *names* (e.g. `SiloWordmark`) are referenced
+`~/couchnight/brand/generated` (status column below: DONE / PENDING / KEPT).
+Refreshed 2026-12-21 with the "Projectionist head" mark (camera body, amber-ringed lens) and the
+one-colour cream wordmark from couchnight-brand `dist/assets` (same file names and pixel sizes; the
+`SiloMark` PNGs keep their 79×77 / 159×154 / 238×231 boxes with the wider mark fitted inside). Asset *names* (e.g. `SiloWordmark`) are referenced
 from Swift and stay unchanged; only the image contents should be swapped.
 
 ## App icons
@@ -22,7 +25,7 @@ from Swift and stay unchanged; only the image contents should be swapped.
 ## In-app logos
 | Path | What it is | Status |
 |---|---|---|
-| `iosApp/iosApp/Assets.xcassets/SiloWordmark.imageset/silo-wordmark-white.svg` | "Silo" wordmark; shown via `SiloWordmarkView` on server setup, profile selection, Home header, Mac sidebar, tvOS top menu bar, Marquee layout | DONE — two-tone `common/wordmark.svg` paths centred on the same 764×400 canvas (layout height unchanged; the longer word fills the width) |
+| `iosApp/iosApp/Assets.xcassets/SiloWordmark.imageset/silo-wordmark-white.svg` | "Silo" wordmark; shown via `SiloWordmarkView` on server setup, profile selection, Home header, Mac sidebar, tvOS top menu bar, Marquee layout | DONE — one-colour cream `common/wordmark.svg` paths (two-tone until 2026-12-21) centred on the same 764×400 canvas (layout height unchanged; the longer word fills the width) |
 | `iosApp/iosApp/Assets.xcassets/SiloMark.imageset/silo-mark-flat.svg` | Silo mark (glyph); used in `DesignSystem/Marquee/MarqueeTV.swift` | DONE as PNG — no vector CouchNight mark exists, so the SVG became `silo-mark-flat.png`/`@2x`/`@3x` (79×77 / 159×154 / 238×231) from `common/mark-cutout.png`; `siloIconField` behind it set to indigo `#1D1238` |
 | `iosApp/iosApp/Assets.xcassets/SiloProjectIcon.imageset/silo-project-icon-{128,256,512}.png` | Silo project icon; used in `DesignSystem/Marquee/MarqueeControls.swift` | DONE — from `common/icon-master-1024.png`, same 128/256/512 sizes |
 
