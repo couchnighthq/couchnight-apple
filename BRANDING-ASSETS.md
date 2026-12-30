@@ -1,5 +1,14 @@
 # Branding assets carrying Silo branding (CouchNight fork)
 
+> **2026-12-21, owner's Figma slot exports:** every image slot below now holds the owner's
+> per-slot Figma export (couchnight-brand `art/figma/slots/`), used as-is, uniformly downscaled,
+> or converted without a visual change. Where a row below describes the earlier generated art,
+> this note overrides it: AppIcon + all macOS sizes = App icon export (square, full bleed);
+> tvOS layers and Top Shelf = the tvOS exports (front @2x = App Store front downscaled);
+> `SiloWordmark` = `silo-wordmark.png`, the 764×400 phone app logo export (replaces the SVG);
+> `SiloMark` = adaptive foreground export at 77/154/231 px (square, the mark is smaller in its
+> box than the old tight crop); `SiloProjectIcon` / `assets/icon.png` = App icon downscaled.
+
 Branding pass (2026-11-27) replaced the shipped Silo artwork with CouchNight artwork from
 `~/couchnight/brand/generated` (status column below: DONE / PENDING / KEPT).
 Refreshed 2026-12-21 with the "Projectionist head" mark (camera body, amber-ringed lens) and the
